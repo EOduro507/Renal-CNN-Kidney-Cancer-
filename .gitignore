@@ -1,0 +1,11 @@
+# Ignore large model files
+*.h5
+*.keras
+*.weights
+
+# Ignore datasets
+kidneycancer/
+__pycache__/
+.ipynb_checkpoints/
+.env
+venv/
